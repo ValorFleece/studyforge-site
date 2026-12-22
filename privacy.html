@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <title>StudyForge Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <nav><a href="index.html">StudyForge</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
 <div class="card">
 <h1>StudyForge Privacy Policy</h1><div class="holo"></div>
-<p class="sub">App: VF StudyForge (iPhone) · Developer: ValorFleece Development · Effective: December 19, 2026 (updated for Premium and the Support ID)</p>
+<p class="sub">App: VF StudyForge (iPhone) · Developer: ValorFleece Development · Effective: December 19, 2026 · Updated: December 21, 2026 (security and data protection)</p>
 <p><span class="pill">No personal information collected</span></p>
 <p>StudyForge is a study app for learners from elementary school through graduate school. It is built so that it does not collect personal information from anyone, including children. The only thing StudyForge can store on a server is an optional, random Support ID that you create yourself (see below).</p>
 
@@ -28,10 +30,11 @@
 <p>In Profile, a grown-up can tap <strong>Show support ID</strong>. Only then does StudyForge create a random Support ID (for example <code>3f2b8c1e-9d4a-4b6e-8f10-2a3b4c5d6e7f</code>) on the StudyForge server. If you send this ID to ValorFleece Development, we can turn on StudyForge Premium for you at no charge (for example for family and friends).</p>
 <ul>
 <li><strong>What the server stores:</strong> the Support ID, a scrambled (hashed) version of a secret key that only your iPhone knows, when the ID was created, and whether complimentary Premium is on and when it ends. Nothing else: no name, email, phone number, device identifier, location, or study content.</li>
-<li><strong>Why:</strong> only to check whether complimentary Premium is on (App Functionality). It is never used for advertising or tracking and never shared or sold.</li>
+<li><strong>Why:</strong> only to check whether complimentary Premium is on (App Functionality). It is never used for advertising or tracking. ValorFleece Development does not sell or share it.</li>
 <li><strong>Where:</strong> the StudyForge server runs on Cloudflare Workers with a Cloudflare D1 database (Cloudflare, Inc. acts as our service provider). Like any website, Cloudflare receives standard connection information such as your network&rsquo;s IP address. When a Support ID is created, StudyForge stores only a short scrambled code derived from it, to stop automated mass sign-ups; these codes are removed once they are more than an hour old (cleanup runs each time a Support ID is created).</li>
 <li><strong>On your iPhone:</strong> the Support ID and its secret key are stored in the iPhone Keychain on this device only. A note of your Premium end date is kept so Premium works offline and stops on time.</li>
 <li><strong>Deleting it:</strong> "Delete all my StudyForge data" deletes the Support ID from the server, and any complimentary Premium on it ends. If you are offline, it is deleted the next time StudyForge is online. Deleting and reinstalling the app gives a new Support ID.</li>
+<li><strong>Automatic deletion:</strong> a Support ID is deleted from the server automatically 12 months after it was created, unless Premium is turned on for it at that time. A deleted ID simply stops working; the app then offers to make a new one if you ever want Premium.</li>
 </ul>
 
 <h2>StudyForge Premium and App Store purchases</h2>
@@ -59,6 +62,26 @@
 
 <h2>On-device AI</h2>
 <p>On supported iPhones, StudyForge uses Apple's on-device language model (Apple Intelligence) to write lessons, reels and answers. This runs entirely on your iPhone. Your questions are not sent to ValorFleece Development or to any AI company. AI answers are labeled and can contain mistakes. The app blocks names, emails, phone numbers and ID numbers from being typed into chat.</p>
+
+<h2>How we protect data</h2>
+<ul>
+<li><strong>Minimum data.</strong> StudyForge does not ask for your name, email, phone number, birth date or location. Study content stays on your iPhone.</li>
+<li><strong>Encrypted connections.</strong> StudyForge talks to the Premium server and to public learning sources only over HTTPS. The app refuses plain http addresses.</li>
+<li><strong>Protected keys.</strong> The Support ID&rsquo;s secret key is kept in the iPhone Keychain (this iPhone only, not backed up or synced). The server keeps only a one-way hash of it, so even we cannot read it. A copied Support ID can be pasted only on this iPhone, and the copy expires after 10 minutes.</li>
+<li><strong>Locked-down server.</strong> The Premium server accepts only the app&rsquo;s few requests, limits repeated wrong guesses and mass sign-ups, gives no access to websites or other apps, and can be changed only with a private key held by the developer.</li>
+<li><strong>Safe links.</strong> Links and pictures from downloaded learning content open or load only from a short list of trusted sites, and links open only after the grown-up check.</li>
+<li><strong>Safe software.</strong> The app is built from open-source packages taken only from the official package registry, checked against known-vulnerability lists, and covered by automated security tests before every release. Builds cannot run unreviewed code on their own.</li>
+<li><strong>If something goes wrong.</strong> If we find a problem that could expose a Support ID, we will fix it, delete the affected IDs and post a notice on the Support page. Please report security concerns to the email address below.</li>
+</ul>
+
+<h2>Data summary</h2>
+<ul>
+<li><strong>Stays on your iPhone only:</strong> flashcards, settings, lessons, photos and files you add, lecture audio and transcripts, saved reels, progress counts (if turned on), remembered answers (if turned on), and free-plan usage counts. Chats are not saved.</li>
+<li><strong>Sent to the Premium server, only if a grown-up creates a Support ID:</strong> the random Support ID and a hashed secret. Kept until you delete it, or deleted automatically 12 months after creation unless Premium is on.</li>
+<li><strong>Handled by Apple:</strong> purchases, receipts and your Apple ID. We never receive them.</li>
+<li><strong>Downloaded, not uploaded:</strong> public learning content from the sources listed above.</li>
+<li><strong>Never collected by StudyForge:</strong> name, email, phone, birth date, location, contacts, advertising identifiers, analytics or crash reports.</li>
+</ul>
 
 <h2>Children</h2>
 <p>StudyForge is designed to be safe for children:</p>
